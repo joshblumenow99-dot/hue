@@ -1,0 +1,11 @@
+{
+  "appId": "app.hue.game",
+  "appName": "Hue",
+  "webDir": "public",
+  "ios": {
+    "contentInset": "always"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
