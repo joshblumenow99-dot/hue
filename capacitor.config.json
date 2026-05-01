@@ -1,6 +1,6 @@
 {
-  "appId": "app.hue.game",
-  "appName": "Hue",
+  "appId": "app.colourly.game",
+  "appName": "Colourly",
   "webDir": "public",
   "ios": {
     "contentInset": "always"
