@@ -8,9 +8,9 @@ Generated against Apple's review guidelines as of 2026.
 - [ ] iOS 15+ deployment target
 
 ## Metadata
-- [ ] App name: `Hue` (≤ 30 chars) — verify uniqueness in App Store
-- [ ] Subtitle: e.g. "Daily Color Puzzle" (≤ 30 chars)
-- [ ] Keywords: `puzzle, daily, color, brain, logic, mastermind, wordle, mind, code, decode`
+- [ ] App name: `Colourly` (≤ 30 chars) — verify uniqueness in App Store
+- [ ] Subtitle: e.g. "Daily Colour Puzzle" (≤ 30 chars)
+- [ ] Keywords: `puzzle, daily, colour, brain, logic, mind, code, decode, hue, palette`
 - [ ] Description: lead with "daily puzzle, new hue every midnight". Avoid "Mastermind clone" or "Wordle clone" framing
 - [ ] What's New: write fresh per version, not generic
 - [ ] No "Android" or "Google Play" mentions anywhere
@@ -32,6 +32,6 @@ Generated against Apple's review guidelines as of 2026.
 - [ ] No crashes for 24 hours of usage testing
 
 ## Likely review questions (and answers)
-- "Is this a Mastermind clone?" → No. Hue uses positional feedback (Wordle-style), not count-only feedback (Mastermind-style). The mechanic, UI, monetization, and content are all original. Mastermind itself is a 1970 board game by Mordecai Meirowitz; mechanics derived from public-domain Bulls and Cows.
+- "Is this a Mastermind clone?" → No. Colourly uses positional feedback (Wordle-style), not count-only feedback (Mastermind-style). The mechanic, UI, monetisation, and content are all original. Mastermind itself is a 1970 board game by Mordecai Meirowitz; mechanics derived from public-domain Bulls and Cows.
 - "Does it use third-party login?" → No, no accounts in v0.3.
 - "Does it require a network connection?" → No, fully offline.
